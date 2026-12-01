@@ -1,0 +1,28 @@
+{
+  "name": "portal-editorial-inteligente",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Portal Editorial Inteligente construido con Astro, TypeScript y Tailwind CSS v4.3",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "build:root": "astro build && node scripts/build-root-index.mjs",
+    "preview": "astro preview",
+    "astro": "astro",
+    "check": "astro check",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@astrojs/rss": "^4.0.19",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.13",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
